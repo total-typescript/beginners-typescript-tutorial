@@ -3,19 +3,19 @@
   "extends": ["config:base"],
   "packageRules": [
     {
-      "packagePatterns": ["*"],
-      "excludePackagePatterns": [
-        "typescript",
-        "vitest",
-        "jsdom",
-        "prettier",
-        "vite-tsconfig-paths",
-        "react",
-        "@types/react",
-        "@total-typescript/exercise-cli",
-        "zod"
+      "matchPackageNames": [
+        "!typescript",
+        "!vitest",
+        "!jsdom",
+        "!prettier",
+        "!vite-tsconfig-paths",
+        "!react",
+        "!@types/react",
+        "!@total-typescript/exercise-cli",
+        "!zod"
       ],
       "enabled": false
     }
   ]
 }
+
